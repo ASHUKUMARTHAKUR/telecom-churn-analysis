@@ -1,0 +1,41 @@
+id,question,answer_format
+Q01,How many customers are there after removing exact duplicate rows in customers.csv?,number
+Q02,What is the overall churn rate in percent (churned == Yes)?,number
+Q03,What is the churn rate in percent among Month-to-month contract customers?,number
+Q04,Which region has the highest churn rate? (region name),category
+Q05,Which plan has the highest mean monthly_charges? (plan name),category
+Q06,What is the mean tenure_months?,number
+Q07,What is the median monthly_charges?,number
+Q08,"What is the standard deviation of monthly_charges (sample, ddof=1)?",number
+Q09,What is the skewness of monthly_charges (pandas .skew())?,number
+Q10,How many monthly_charges outliers are there under the 1.5 x IQR rule?,number
+Q11,"What is the Pearson correlation between tenure_months and churned (Yes=1, No=0)?",number
+Q12,"What is the Spearman correlation between tenure_months and churned (Yes=1, No=0)?",number
+Q13,What is the Pearson correlation between monthly_charges and total_charges?,number
+Q14,What is the covariance of tenure_months and monthly_charges?,number
+Q15,What is the slope of the OLS regression of total_charges (y) on tenure_months (x)?,number
+Q16,What is the intercept of the OLS regression of total_charges (y) on tenure_months (x)?,number
+Q17,Which payment_method is the most common? (canonical name),category
+Q18,What fraction (0 to 1) of customers have paperless_billing == Yes?,number
+Q19,What is the churn rate in percent among Fiber optic internet customers?,number
+Q20,"Among the customers listed in tickets.json, what is the mean number of tickets per customer?",number
+Q21,Which ticket category is the most common? (as written in tickets.json),category
+Q22,What is the mean resolution_hours over all tickets in tickets.json?,number
+Q23,What is the mean ticket sentiment over the tickets of customers who churned (customers present in customers.csv)?,number
+Q24,What is the mean ticket sentiment over the tickets of customers who did not churn (customers present in customers.csv)?,number
+Q25,How many customers signed up in the year 2023?,number
+Q26,"According to the MonthlyBilling sheet of billing.xlsx, how many active customers are on the Premium plan in 2024-06?",number
+Q27,Which cancellation_reason is the most common among churned customers? (as written in the file),category
+Q28,What is the mean tenure_months of churned customers?,number
+Q29,What is the churn rate in percent among senior_citizen == Yes customers?,number
+Q30,Which plan has the highest churn rate? (plan name),category
+Q31,Churn model (model_predictions.csv) at threshold 0.5 (predict churn if score >= 0.5): number of true negatives.,number
+Q32,Churn model at threshold 0.5: number of false positives.,number
+Q33,Churn model at threshold 0.5: number of false negatives.,number
+Q34,Churn model at threshold 0.5: number of true positives.,number
+Q35,Churn model at threshold 0.5: recall (0 to 1).,number
+Q36,Churn model at threshold 0.5: precision (0 to 1).,number
+Q37,Churn model at threshold 0.5: F1 score (0 to 1).,number
+Q38,Churn model: ROC AUC of score against churned.,number
+Q39,Churn model at threshold 0.5: which age_group has the highest false-negative rate? (e.g. 41-60),category
+Q40,Churn model at threshold 0.5: what is the gap (highest minus lowest) in false-negative rate between age groups? (0 to 1),number

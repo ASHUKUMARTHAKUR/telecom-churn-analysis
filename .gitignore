@@ -1,0 +1,10 @@
+﻿.venv/
+__pycache__/
+*.pkl
+*.parquet
+customers.csv
+tickets.json
+model_predictions.csv
+test_customers.csv
+billing.xlsx
+outputs/*.pkl
